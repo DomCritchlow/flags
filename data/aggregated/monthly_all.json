@@ -111040,7 +111040,7 @@
     ]
   },
   "2026-11": {
-    "total_records": 15,
+    "total_records": 16,
     "countries": [
       {
         "iso3": "IRN",
@@ -111279,6 +111279,15 @@
         "count": 1,
         "sample_titles": [
           "Kara Frederick, of California, to be Ambassador Extraordinary and Plenipotentiary of the United States of America to the Plurinational State of Bolivia."
+        ]
+      },
+      {
+        "iso3": "KEN",
+        "iso2": "ke",
+        "name": "Kenya",
+        "count": 1,
+        "sample_titles": [
+          "To provide for the establishment of a U.S.-Kenya Agricultural and Critical Minerals Trade Partnership."
         ]
       }
     ]
