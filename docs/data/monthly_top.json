@@ -10645,5 +10645,20 @@
       "A resolution requesting information on the Russian Federation's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
       "Strengthening Sanctions on Russia Act"
     ]
+  },
+  {
+    "month": "2026-12",
+    "country_iso3": "BRA",
+    "country_iso2": "br",
+    "country_name": "Brazil",
+    "mention_count": 1,
+    "total_records_scanned": 1,
+    "runner_up_iso3": null,
+    "runner_up_iso2": null,
+    "runner_up_name": null,
+    "runner_up_count": 0,
+    "sample_titles": [
+      "Strengthening the Rule of Law in the Brazilian Amazon Act"
+    ]
   }
 ]

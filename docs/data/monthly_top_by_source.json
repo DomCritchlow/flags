@@ -9361,5 +9361,16 @@
         "Mikhail Bogachek, of Florida, to be Ambassador Extraordinary and Plenipotentiary of the United States of America to the Republic of Kosovo."
       ]
     }
+  },
+  "2026-12": {
+    "bill": {
+      "iso3": "BRA",
+      "iso2": "br",
+      "name": "Brazil",
+      "count": 1,
+      "sample_titles": [
+        "Strengthening the Rule of Law in the Brazilian Amazon Act"
+      ]
+    }
   }
 }

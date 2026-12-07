@@ -111292,5 +111292,19 @@
         ]
       }
     ]
+  },
+  "2026-12": {
+    "total_records": 1,
+    "countries": [
+      {
+        "iso3": "BRA",
+        "iso2": "br",
+        "name": "Brazil",
+        "count": 1,
+        "sample_titles": [
+          "Strengthening the Rule of Law in the Brazilian Amazon Act"
+        ]
+      }
+    ]
   }
 }
