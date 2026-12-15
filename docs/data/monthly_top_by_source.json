@@ -9364,12 +9364,13 @@
   },
   "2026-12": {
     "bill": {
-      "iso3": "BRA",
-      "iso2": "br",
-      "name": "Brazil",
-      "count": 1,
+      "iso3": "UKR",
+      "iso2": "ua",
+      "name": "Ukraine",
+      "count": 2,
       "sample_titles": [
-        "Strengthening the Rule of Law in the Brazilian Amazon Act"
+        "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran and Ukraine.",
+        "A bill to authorize amounts for the purpose of investigating, documenting, verifying, and preventing the Russian Federation's ongoing and systemic unlawful transfer, deportation, indoctrination, and militarization of Ukrainian children, and for other purposes."
       ]
     }
   }

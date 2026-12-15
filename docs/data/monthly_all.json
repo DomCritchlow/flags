@@ -111294,8 +111294,18 @@
     ]
   },
   "2026-12": {
-    "total_records": 1,
+    "total_records": 9,
     "countries": [
+      {
+        "iso3": "UKR",
+        "iso2": "ua",
+        "name": "Ukraine",
+        "count": 2,
+        "sample_titles": [
+          "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran and Ukraine.",
+          "A bill to authorize amounts for the purpose of investigating, documenting, verifying, and preventing the Russian Federation's ongoing and systemic unlawful transfer, deportation, indoctrination, and militarization of Ukrainian children, and for other purposes."
+        ]
+      },
       {
         "iso3": "BRA",
         "iso2": "br",
@@ -111303,6 +111313,78 @@
         "count": 1,
         "sample_titles": [
           "Strengthening the Rule of Law in the Brazilian Amazon Act"
+        ]
+      },
+      {
+        "iso3": "IRN",
+        "iso2": "ir",
+        "name": "Iran",
+        "count": 1,
+        "sample_titles": [
+          "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran and Ukraine."
+        ]
+      },
+      {
+        "iso3": "CHN",
+        "iso2": "cn",
+        "name": "China",
+        "count": 1,
+        "sample_titles": [
+          "EXIM China Imports Oversight Act"
+        ]
+      },
+      {
+        "iso3": "MNG",
+        "iso2": "mn",
+        "name": "Mongolia",
+        "count": 1,
+        "sample_titles": [
+          "To promote United States-Mongolia trade by authorizing duty-free treatment for certain imports from Mongolia, and for other purposes."
+        ]
+      },
+      {
+        "iso3": "TZA",
+        "iso2": "tz",
+        "name": "Tanzania",
+        "count": 1,
+        "sample_titles": [
+          "To provide for the establishment of a U.S.-Tanzania Transportation and Trade Partnership."
+        ]
+      },
+      {
+        "iso3": "MMR",
+        "iso2": "mm",
+        "name": "Myanmar",
+        "count": 1,
+        "sample_titles": [
+          "No Burma in EXIM Act"
+        ]
+      },
+      {
+        "iso3": "RUS",
+        "iso2": "ru",
+        "name": "Russia",
+        "count": 1,
+        "sample_titles": [
+          "A bill to authorize amounts for the purpose of investigating, documenting, verifying, and preventing the Russian Federation's ongoing and systemic unlawful transfer, deportation, indoctrination, and militarization of Ukrainian children, and for other purposes."
+        ]
+      },
+      {
+        "iso3": "SOM",
+        "iso2": "so",
+        "name": "Somalia",
+        "count": 1,
+        "sample_titles": [
+          "To designate Somalia under section 244 of the Immigration and Nationality Act to permit nationals of Somalia to be eligible for temporary protected status under such section, and for other purposes."
+        ]
+      },
+      {
+        "iso3": "AFG",
+        "iso2": "af",
+        "name": "Afghanistan",
+        "count": 1,
+        "sample_titles": [
+          "A bill to amend the National Defense Authorization Act for Fiscal Year 2022 to modify the deadline for the Afghanistan War Commission final report."
         ]
       }
     ]

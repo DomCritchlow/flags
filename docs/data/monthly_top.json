@@ -10648,17 +10648,18 @@
   },
   {
     "month": "2026-12",
-    "country_iso3": "BRA",
-    "country_iso2": "br",
-    "country_name": "Brazil",
-    "mention_count": 1,
-    "total_records_scanned": 1,
-    "runner_up_iso3": null,
-    "runner_up_iso2": null,
-    "runner_up_name": null,
-    "runner_up_count": 0,
+    "country_iso3": "UKR",
+    "country_iso2": "ua",
+    "country_name": "Ukraine",
+    "mention_count": 2,
+    "total_records_scanned": 9,
+    "runner_up_iso3": "BRA",
+    "runner_up_iso2": "br",
+    "runner_up_name": "Brazil",
+    "runner_up_count": 1,
     "sample_titles": [
-      "Strengthening the Rule of Law in the Brazilian Amazon Act"
+      "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran and Ukraine.",
+      "A bill to authorize amounts for the purpose of investigating, documenting, verifying, and preventing the Russian Federation's ongoing and systemic unlawful transfer, deportation, indoctrination, and militarization of Ukrainian children, and for other purposes."
     ]
   }
 ]
